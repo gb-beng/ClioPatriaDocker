@@ -13,6 +13,8 @@ concurrency:
 jobs:
   build-push-image:
     uses: beeldengeluid/gha-workflows/.github/workflows/build-push-image.yml@3a0e0f197dd27fd7e7e5a553afc55e1ccb833200 # v2026.10.15
+    with:
+      arm64: true
     secrets: inherit
     permissions:
       contents: read
